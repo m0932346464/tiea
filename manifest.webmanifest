@@ -2,7 +2,7 @@
   "name": "TIEA 資料更新與出席統計",
   "short_name": "TIEA資料更新",
   "start_url": "./",
-  "display": "browser",
+  "display": "standalone",
   "theme_color": "#002060",
   "background_color": "#F2F4F8",
   "icons": [

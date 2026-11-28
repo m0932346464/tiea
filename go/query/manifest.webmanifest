@@ -1,8 +1,8 @@
 {
   "name": "TIEA 報名查詢",
   "short_name": "TIEA查詢",
-  "start_url": "./",
-  "display": "browser",
+  "start_url": "./?app",
+  "display": "standalone",
   "theme_color": "#0F1E45",
   "background_color": "#F3F4F7",
   "icons": [
