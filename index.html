@@ -182,9 +182,11 @@ footer{font-size:12px;color:var(--muted);line-height:1.7;border-top:1px solid va
   .brandbar{flex-wrap:nowrap}
   .org-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 }
+.sample{background:#8A2F14;color:#fff;text-align:center;padding:12px 16px;font-weight:700;line-height:1.5;position:sticky;top:0;z-index:50}
 </style>
 </head>
 <body>
+<div class="sample" role="note">範例網頁，請勿填寫。本頁已停止收件，不會收到任何資料。</div>
 <div class="wrap">
   <header class="brandbar">
     <a class="org" href="./">
@@ -206,7 +208,7 @@ footer{font-size:12px;color:var(--muted);line-height:1.7;border-top:1px solid va
         <label for="year"><span class="no">1</span>各屆資料更新：選擇你的屆別</label>
         <div class="pick-row">
           <select id="year" required aria-describedby="year-err"></select>
-          <button class="go" type="submit">進入填寫 →</button>
+          <button class="go" type="submit">查看範例 →</button>
         </div>
         <div class="err" id="year-err" hidden>請先選擇屆別。</div>
       </form>
@@ -308,7 +310,7 @@ function drawCards(){
         <span class="mem">會員 <b class="num">${(c.members || []).length}</b> 人</span>
         <span class="agmc">大會 <b class="num">${a}</b> 人</span>
       </div>
-      <span class="enter">進入填寫 →</span></a>`;
+      <span class="enter">查看範例 →</span></a>`;
   }).join('');
 }
 
